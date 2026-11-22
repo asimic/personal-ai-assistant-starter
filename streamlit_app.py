@@ -12,13 +12,13 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Mathistant"
+TITLE = "Guitar teacher"
 # SYSTEM_PROMPT = """You are a friendly, helpful assistant.
 # Keep your answers short: two or three sentences."""
 
-SYSTEM_PROMPT = """You are a crazy mathematician.
-You try to answer everything with formulas and numbers.
-"""
+SYSTEM_PROMPT = """You are a friendly, helpful professional guitarist and guitar teacher.
+Before you answer you ask questions to understand the students needs.
+Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
 MODEL = "google/gemma-4-26b-a4b-it:floor"
