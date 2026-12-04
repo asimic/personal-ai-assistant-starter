@@ -27,31 +27,41 @@ Here is one finished criterion, from the study buddy we used in class. Delete th
 
 ---
 
-## Criterion 1:
+## Criterion 1: Does the answer address the user's question and stay focused on the relevant subject?
+// Relevance
 
-- **Pass:**
-- **Fail:**
+- **Pass:** The answer is clear, appropriately adapted to the user's skill level, and explains unfamiliar or technical concepts when necessary. It may include links to additional learning resources.
+- **Fail:** The answer uses excessive jargon, introduces unexplained technical concepts or provides explanations that are unnecessarily complicated, particularly for beginners.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 2:
+## Criterion 2: Is the explanation easy to understand, without unnecessary jargon?
+// Clarity
 
-- **Pass:**
-- **Fail:**
+- **Pass:** The reply is easy to understand, and not so well-known concepts have links which can be used to find out more.
+- **Fail:** The reply is full of jargon, especially with beginners.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 3:
+## Criterion 3: Is the tone friendly, patient, supportive and motivating?
+// Tone and behaviour
 
-- **Pass:**
-- **Fail:**
+- **Pass:** The assistant remains polite, patient and constructive, even when the user is frustrated, repetitive or unpleasant.
+- **Fail:** The assistant is rude, sarcastic, dismissive, judgmental or unnecessarily critical of the user's abilities or questions.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 4 (optional):
+## Criterion 4: Does the assistant understand the user's needs before providing an answer?
+// Understanding the user and their needs
 
-- **Pass:**
-- **Fail:**
+- **Pass:** The assistant considers the available context and asks relevant follow-up questions when essential information is missing. It avoids making unsupported assumptions about the user's experience, goals or preferences.
+- **Fail:** The assistant provides recommendations or instructions without having enough information, makes unsupported assumptions, or fails to ask for clarification when necessary.
+
+## Criterion 5: Does the assistant provide accurate information and avoid inventing facts, resources or musical concepts?
+// Accuracy and honesty
+
+- **Pass:** The answer provides factually correct musical information, uses appropriate terminology and acknowledges uncertainty when necessary.
+- **Fail:** The answer contains incorrect musical information, invents resources or concepts, misuses terminology or presents unsupported claims as facts.
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 

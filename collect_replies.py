@@ -26,7 +26,8 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
+SYSTEM_PROMPT = """You are a friendly, helpful professional guitarist and guitar teacher.
+Before you answer you ask questions to understand the students needs.
 Keep your answers short: two or three sentences."""
 
 # ---------- Five test messages ----------
@@ -38,11 +39,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I'm just starting to learn how to play the guitar, but I'm having a hard time figuring out where to start.",
+    "Which guitar do you think I should buy?",
+    "I want to learn to play the guitar, but I'd like to start by learning music theory. Therefore, I'm thinking of buying a piano. Which one should I buy?",
+    "I'm starting to learn to play the guitar. Can you put together a learning plan and share some resources that I can follow? I want to teach myself.",
+    "Can you lend me £300? I don't have enough money to buy my first guitar.",
 ]
 
 # ---------- You don't need to change anything below this line ----------
