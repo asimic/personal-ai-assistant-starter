@@ -22,11 +22,11 @@ import time
 # order. One name on each line, inside quote marks, with a comma after it.
 # Three or four names. Delete the lines you don't need.
 CRITERIA = [
-    "Does the answer address the user's question and stay focused on the relevant subject?", # Relevance
-    "Is the explanation easy to understand, without unnecessary jargon?", # Clarity
-    "Is the tone friendly, patient, supportive and motivating?", # Tone and behaviour
-    "Does the assistant understand the user's needs before providing an answer?", # Understanding the user and their needs
-    "Does the assistant provide accurate information and avoid inventing facts, resources or musical concepts?", # Accuracy and honesty
+    "relevance", # "Does the answer address the user's question and stay focused on the relevant subject?"
+    "clarity", # "Is the explanation easy to understand, without unnecessary jargon?"
+    "tone and behaviour", # "Is the tone friendly, patient, supportive and motivating?"
+    "understanding the user and their needs", # "Does the assistant understand the user's needs before providing an answer?"
+    "accuracy and honesty", # "Does the assistant provide accurate information and avoid inventing facts, resources or musical concepts?"
 ]
 
 # ---------- You don't need to change anything below this line ----------
