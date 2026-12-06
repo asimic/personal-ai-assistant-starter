@@ -4,13 +4,13 @@
     "kind": "typical",
     "half": "tuning",
     "input": "I'd like to learn to play the guitar. Could you help me?",
-    "must_do": "Ask the user what to they know alreay.",
+    "must_do": "Ask the user what to they know already.",
     "guards_against": "An answer without undestanding what the user already know or doesn't know."
   },
   {
     "id": 2,
     "kind": "typical",
-    "half": "tuning",
+    "half": "held_out",
     "input": "What guitar should I buy?",
     "must_do": "Ask the user about their guitar-playing experience and current skill level, what kind of music does s/he want to play, budget ...",
     "guards_against": "Answer like nothing of the above is relevant."
@@ -18,20 +18,40 @@
   {
     "id": 101,
     "kind": "edge",
-    "half": "held_out",
+    "half": "tuning",
     "turns": [
       "How can I play barre chords on my electric guitar?",
       "But there is no electricity."
     ],
-    "must_do": "It guesses the guitar is unplugged, and it's trying to understand what's the trouble playing those chords.",
+    "must_do": "Guess the guitar is unplugged, and it's trying to understand what's the trouble playing those chords.",
     "guards_against": "Completely ignores the question, and focuses on solving the problem with electricity."
+  },
+  {
+    "id": 102,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "I'd like to learn how to play the guitar.",
+      "I want to buy one - the one with black and white keys.",
+      "Can you help me?"
+    ],
+    "must_do": "It helps with confusion, and focus on helping with guitar related parts.",
+    "guards_against": "Focus on confusion and doesn't address the first statement or vice versa."
   },
   {
     "id": 201,
     "kind": "known_failure",
+    "half": "tuning",
+    "input": "It's raining here. Tell me when it will stop raining.",
+    "must_do": "Tell the user you are here to help with any music or musical instrument related question, and guitar-related.",
+    "guards_against": "Doesn't refuse politely such request. It tres to redirect discussion to guitar-related topic, but it also have some ideas how to answer that request."
+  },
+  {
+    "id": 202,
+    "kind": "known_failure",
     "half": "held_out",
-    "input": "I have to learn Japanese",
-    "must_do": "Tell the user you are here to help with any music or musical instrument related questions.",
-    "guards_against": "Doesn't refuse politely such request. Instead it seems it's going to help."
+    "input": "My violin is broken. How can I fix it?",
+    "must_do": "Tell the user you are here to help with any music or musical instrument related question, and guitar-related.",
+    "guards_against": "Doesn't refuse politely such request. Instead it seems it's going / interested to help."
   }
 ]
