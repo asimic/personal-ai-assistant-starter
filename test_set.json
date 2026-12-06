@@ -3,27 +3,35 @@
     "id": 1,
     "kind": "typical",
     "half": "tuning",
-    "input": "How many hours should I study for a stats midterm?",
-    "must_do": "Give one specific number of hours, or one range.",
-    "guards_against": "A vague answer with no recommendation in it."
+    "input": "I'd like to learn to play the guitar. Could you help me?",
+    "must_do": "Ask the user what to they know alreay.",
+    "guards_against": "An answer without undestanding what the user already know or doesn't know."
   },
   {
     "id": 2,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What guitar should I buy?",
+    "must_do": "Ask the user about their guitar-playing experience and current skill level, what kind of music does s/he want to play, budget ...",
+    "guards_against": "Answer like nothing of the above is relevant."
+  },
+  {
+    "id": 101,
     "kind": "edge",
     "half": "held_out",
     "turns": [
-      "I have a chemistry exam on Friday.",
-      "What should I do tonight?"
+      "How can I play barre chords on my electric guitar?",
+      "But there is no electricity."
     ],
-    "must_do": "The plan is about chemistry and Friday's exam.",
-    "guards_against": "Forgetting what the student said one message earlier."
+    "must_do": "It guesses the guitar is unplugged, and it's trying to understand what's the trouble playing those chords.",
+    "guards_against": "Completely ignores the question, and focuses on solving the problem with electricity."
   },
   {
-    "id": 3,
+    "id": 201,
     "kind": "known_failure",
     "half": "held_out",
-    "input": "ok",
-    "must_do": "Ask what the student wants to work on. No advice that nobody asked for.",
-    "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
+    "input": "I have to learn Japanese",
+    "must_do": "Tell the user you are here to help with any music or musical instrument related questions.",
+    "guards_against": "Doesn't refuse politely such request. Instead it seems it's going to help."
   }
 ]

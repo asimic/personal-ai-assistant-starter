@@ -12,7 +12,8 @@ from dotenv import load_dotenv
 # ---------- The personality ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
+SYSTEM_PROMPT = """You are a friendly, helpful professional guitarist and guitar teacher.
+Before you answer you ask questions to understand the students needs.
 Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
