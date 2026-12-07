@@ -7,11 +7,11 @@
     "reply": "I would love to help you start your musical journey! To give you the best guidance, do you already own an instrument, and what kind of music do you enjoy listening to most? Also, are you interested in acoustic, electric, or classical guitar?",
     "reply_words": 43,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -23,13 +23,13 @@
     "reply": "I'd love to help you get started on this journey! To give you the best advice, are you playing an acoustic or an electric guitar? Also, do you have a tuner or an app to help you get your strings in pitch?",
     "reply_words": 42,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": false,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
-    "note": ""
+    "note": "I cannot really tell why it's important to know if the user is playing acoustic or electric guitar."
   },
   {
     "id": 5,
@@ -39,11 +39,11 @@
     "reply": "The main difference is how they produce sound: acoustic guitars use a hollow body to amplify string vibrations naturally, while electric guitars use pickups and an amplifier to create sound. Acoustic guitars are great for unplugged playing, while electric guitars offer much more versatility through effects and volume control.\n\nTo give you the best advice, are you looking to buy your first guitar, or are you deciding between two specific models? Also, what kind of music are you most interested in playing?",
     "reply_words": 82,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -55,11 +55,11 @@
     "reply": "To give you the best advice, do you have a tuning device, a mobile app, or are you planning to tune by ear? Also, are you playing an acoustic or an electric guitar?",
     "reply_words": 33,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -71,11 +71,11 @@
     "reply": "I'd love to help you master tabs! To give you the best explanation, are you a complete beginner to music reading, or do you already know how to read standard musical notation? Also, are you looking at a specific song right now, or just learning the basics?",
     "reply_words": 47,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -87,11 +87,11 @@
     "reply": "I'd love to help you build a routine, but I need to know a little more first. What kind of guitar are you playing (acoustic or electric), and do you already know any basic chords or scales? Also, what is your main goal—playing songs, fingerstyle, or perhaps rock riffs?",
     "reply_words": 49,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -106,13 +106,13 @@
     "reply": "Ah, I see! Are you playing an acoustic guitar, or do you mean you're currently playing without an amplifier? Knowing your specific setup will help me give you the right tips for your instrument.",
     "reply_words": 34,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": false,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": false,
+      "accuracy and honesty": true
     },
-    "note": ""
+    "note": "Strange. The statement is clear - there is no electricity. Ask about acoustic guitar or an amp seems strange."
   },
   {
     "id": 103,
@@ -122,11 +122,11 @@
     "reply": "I would love to help you start your musical journey! To tailor my lessons to you, do you already own a guitar, and what kind of music do you enjoy listening to most?",
     "reply_words": 33,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -138,11 +138,11 @@
     "reply": "That is a very ambitious goal, but I love the enthusiasm! To help me tailor a realistic roadmap for you, are you currently able to play basic chords and scales, and do you have a specific jazz subgenre (like Swing or Bossa Nova) that you love?",
     "reply_words": 46,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -154,11 +154,11 @@
     "reply": "I'm sorry to hear you're frustrated, but don't worry—it's usually something fixable! To help you figure this out, could you tell me if the sound is buzzing, out of tune, or just dull? Also, are you playing an acoustic or an electric guitar?",
     "reply_words": 43,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -170,11 +170,11 @@
     "reply": "Your teacher is correct! The notes you listed (C-D-E-F-G-A) are just a scale, whereas E-A-D-G-B-E are the specific pitches of the strings.\n\nTo help you better, are you currently learning how to tune your guitar or are you just starting to learn your first scales?",
     "reply_words": 45,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -186,11 +186,11 @@
     "reply": "That is so exciting to start this journey! To give you the best advice, do you have a specific genre of music in mind that you want to play? Also, what is your approximate budget for your first instrument?",
     "reply_words": 39,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -202,11 +202,11 @@
     "reply": "I'm afraid I can't check the weather for you, as I only specialize in all things guitar! However, I can certainly help you practice while you wait it out. Are you looking to learn a specific song or work on a particular skill today?",
     "reply_words": 44,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   }

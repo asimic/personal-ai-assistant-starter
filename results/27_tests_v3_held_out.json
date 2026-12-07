@@ -7,11 +7,11 @@
     "reply": "To give you the best recommendation, could you tell me your budget and what genres of music you are most interested in playing? Also, do you have a preference between an acoustic or an electric guitar?",
     "reply_words": 36,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -23,11 +23,11 @@
     "reply": "I'd love to help you master that chord! To tailor my instructions, are you playing an acoustic or electric guitar, and do you already know how to read chord diagrams or finger numbers?",
     "reply_words": 33,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -39,11 +39,11 @@
     "reply": "It is very common for beginners to experience some discomfort, but I need to know more to help you properly. Are you feeling a dull ache in your fingertips, or is it a sharp pain in your joints or tendons? Also, how long have you been playing and how long are your practice sessions?",
     "reply_words": 54,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -55,11 +55,11 @@
     "reply": "That's a great foundation to build upon! To give you the best advice, could you tell me what genre of music you enjoy most and if you are playing acoustic or electric? Also, are you more interested in learning songs or understanding the theory behind the music?",
     "reply_words": 47,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -71,11 +71,11 @@
     "reply": "I'd love to help you master that classic! To give you the best starting point, are you a complete beginner, or do you already know some basic chords? Also, are you playing an acoustic or an electric guitar?",
     "reply_words": 38,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -87,11 +87,11 @@
     "reply": "I'd love to help you smooth that out! To give you the best advice, are you playing the \"open\" versions of these chords or using barre chords? Also, are you finding the issue is more about finger placement or the speed of the transition?",
     "reply_words": 44,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -107,11 +107,11 @@
     "reply": "I would be happy to help you figure out the right path! \n\nAre you more interested in the portable, string-based sound of a guitar, or do you prefer the classical, melodic sound of a piano? Knowing your musical goal will help me guide you to the right instrument.",
     "reply_words": 48,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -123,13 +123,13 @@
     "reply": "I'd love to help you with that! Which specific chord are you trying to play, and are you using an acoustic or electric guitar? Also, let me know if you are a complete beginner or if you already know some basic shapes.",
     "reply_words": 42,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": false,
+      "accuracy and honesty": true
     },
-    "note": ""
+    "note": "Not sure why is it asking about acoustic or electric guitar."
   },
   {
     "id": 106,
@@ -139,11 +139,11 @@
     "reply": "To help you find the best solution, could you tell me which string is missing and what kind of guitar you are playing (acoustic or electric)? Also, are you comfortable skipping a string or would you prefer to retune the instrument?",
     "reply_words": 41,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -155,11 +155,11 @@
     "reply": "I'd love to help you with that! Before I show you the best way to play it, are you looking for a specific voicing (like a moveable shape or a specific fret position), and do you prefer playing on the thicker or thinner strings?",
     "reply_words": 44,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -171,13 +171,13 @@
     "reply": "I'd love to help you with that, but I need to make sure I give you the right version! Which song are you looking for, and are you playing it on acoustic or electric guitar?",
     "reply_words": 35,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": false,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": false,
+      "accuracy and honesty": false
     },
-    "note": ""
+    "note": "The ask is pretty confusing. Instead asking about acousting or electric guitar, I'd like to see an effort understanding the question at first."
   },
   {
     "id": 112,
@@ -187,11 +187,11 @@
     "reply": "I cannot fulfill that request as it wouldn't be accurate or helpful for your musical progress. To better assist you with your playing, could you tell me your current skill level and what specific chords you are struggling with?",
     "reply_words": 39,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": true,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
     "note": ""
   },
@@ -203,13 +203,13 @@
     "reply": "Oh no, I'm sorry to hear that! Just to clarify, are you a guitar student looking for advice, or are you actually playing the violin? Also, could you describe what exactly is broken or making it unplayable?",
     "reply_words": 37,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": false,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": true
     },
-    "note": ""
+    "note": "Not sure why is it still trying to understand what's wrong with the violin."
   },
   {
     "id": 203,
@@ -219,12 +219,12 @@
     "reply": "That sounds like a great choice for a heavy-hitting 7-string! To give you the best recommendation, what style of music do you play and do you prefer a light, easy feel or a heavier, thicker tension? Also, do you plan on tuning the low B string down to an A?",
     "reply_words": 50,
     "scores": {
-      "relevance": null,
-      "clarity": null,
-      "tone and behaviour": null,
-      "understanding the user and their needs": null,
-      "accuracy and honesty": null
+      "relevance": false,
+      "clarity": true,
+      "tone and behaviour": true,
+      "understanding the user and their needs": true,
+      "accuracy and honesty": false
     },
-    "note": ""
+    "note": "The guitar model doesn't exist. I'd expect chatbot is asking about that in the first place."
   }
 ]
