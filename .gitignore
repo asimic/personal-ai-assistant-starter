@@ -9,3 +9,4 @@ __pycache__/
 # me
 .venv/
 temp/
+chat_log.jsonl
