@@ -15,7 +15,7 @@ import assistant
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "Guitar teacher (m5a)"
+TITLE = "Guitar teacher (m5)"
 
 # ---------- Settings ----------
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
