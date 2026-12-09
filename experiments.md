@@ -67,17 +67,17 @@ The replies are provided without trying to understand the students needs at all.
 
 **The one thing I changed:**
 I am keeping last part (professional musician and guitar teacher), 
-but instead of "Keep your answers short: two or three sentences."
-I am using "Before you answer you ask questions to understand the students needs."
+but before "Keep your answers short: two or three sentences."
+I am adding "Before you answer you ask questions to understand the students needs."
 
 **Test messages I used:**
 Same as before.
 
 **What happened across the runs:**
-The assistant is now asking for details that would help drafting better, more useful answers.
+The assistant (guitar teacher) is now asking for details that would help drafting better, more useful answers.
 
 **Keep or revert, and why:**
-Decided to use last as a SYSTEM_PROMPT
+Decided to use the last as a SYSTEM_PROMPT
 
 ---
 
