@@ -15,12 +15,10 @@ import assistant
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "Guitar teacher (m4)"
+TITLE = "Guitar teacher (m5a)"
 
 # ---------- Settings ----------
-# MODEL = "google/gemma-4-26b-a4b-it:floor"
-MAX_REPLY_TOKENS = 150  # the longest reply allowed, in tokens
-MAX_MESSAGES = 12  # the most messages one visitor can send in a chat
+MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
 # On your Codespace, the key comes from .env. Once deployed, it comes
 # from the app's secrets. Either way, it never appears in this file.

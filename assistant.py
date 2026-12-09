@@ -19,20 +19,24 @@ Before you answer you ask questions to understand the students needs.
 Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
-MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
+# my prompt limits answer to two or three sentences
+# 150 reply tokens should be enough for more than 3 large sentences
+MAX_REPLY_TOKENS = 150  # the longest reply allowed, in tokens
 
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
 # 100 is more than a chat can reach, so at 100 nothing is left out.
-MAX_HISTORY_TURNS = 100
+# I would set it to 20, but because MAX_MESSAGES=20 in steamlit_app
+# I decide to go with 10 (half of the max replies)
+MAX_HISTORY_TURNS = 10
 
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one
 # extra call to the model.
-SUMMARIZE_OLDER_TURNS = False
+SUMMARIZE_OLDER_TURNS = True
 
 # Retries: how many times to try a call before giving up. 1 means no retries.
-MAX_TRIES = 1
+MAX_TRIES = 2
 
 # How long to wait for an answer, in seconds, before treating it as failed.
 TIMEOUT_SECONDS = 30
@@ -40,11 +44,11 @@ TIMEOUT_SECONDS = 30
 # Cost: US dollars for one million tokens, for the model named in LLM_MODEL.
 # Look these up on your provider's page for that model. Prices change, so
 # check them again when you change the model.
-PRICE_PER_MILLION_INPUT_TOKENS = 0.0
-PRICE_PER_MILLION_OUTPUT_TOKENS = 0.0
+PRICE_PER_MILLION_INPUT_TOKENS = 0.0433
+PRICE_PER_MILLION_OUTPUT_TOKENS = 0.159
 
 # Streaming: show the reply word by word while the model writes it.
-STREAM_REPLIES = False
+STREAM_REPLIES = True
 
 # Log: every reply is added to this file as one line. Set it to "" to turn it off.
 LOG_FILE = "chat_log.jsonl"
@@ -135,8 +139,10 @@ def summarize(older_messages, usage):
     """Turn the older turns into a short summary. This is one extra call."""
     lines = [f"{message['role']}: {message['content']}" for message in older_messages]
     request = (
-        "Summarize this conversation in two or three sentences. "
-        "Keep every name, date and fact the user stated.\n\n" + "\n".join(lines)
+        """Summarize the conversation in 100–150 tokens. 
+        Preserve key user preferences, important facts, decisions, ongoing tasks, and unresolved questions. 
+        Remove repetition and irrelevant details. 
+        Do not invent information. Make the summary self-contained for future conversations.\n\n""" + "\n".join(lines)
     )
     response = call_model("You summarize conversations.", [{"role": "user", "content": request}])
     add_usage(usage, response.usage)
