@@ -15,7 +15,7 @@ import assistant
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "Guitar teacher"
+TITLE = "Guitar teacher (m4)"
 
 # ---------- Settings ----------
 # MODEL = "google/gemma-4-26b-a4b-it:floor"
