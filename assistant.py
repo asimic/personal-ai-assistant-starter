@@ -21,7 +21,8 @@ Keep your answers short: two or three sentences."""
 # ---------- Settings ----------
 # my prompt limits answer to two or three sentences
 # 150 reply tokens should be enough for more than 3 large sentences
-MAX_REPLY_TOKENS = 150  # the longest reply allowed, in tokens
+# after some testing - decide to increase it to 300
+MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
